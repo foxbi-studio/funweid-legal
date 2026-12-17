@@ -64,6 +64,16 @@
     margin:0 0 18px;padding:0 4px;
   }
   .meta span{display:inline-flex;align-items:center;gap:6px;}
+  .notice{
+    background:#fff8ec;border:1px solid #f0d9a8;border-left:4px solid #e6a23c;
+    border-radius:12px;padding:16px 20px;margin:0 0 20px;color:#5c4a2e;
+  }
+  .notice h3{font-size:16px;margin:0 0 10px;display:flex;gap:10px;flex-wrap:wrap;align-items:baseline;}
+  .notice p{font-size:13.5px;line-height:1.75;margin:0 0 8px;}
+  .notice p:last-child{margin-bottom:0;}
+  .notice table{width:100%;border-collapse:collapse;margin:10px 0 12px;font-size:13px;}
+  .notice th,.notice td{border:1px solid #eedcc0;padding:7px 9px;text-align:left;vertical-align:top;}
+  .notice th{background:#fdf1dd;font-weight:600;}
   article{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:8px 28px 26px;}
   .clause{padding:18px 0;border-bottom:1px solid var(--line);}
   .clause:last-child{border-bottom:0;}
@@ -133,9 +143,58 @@
   </section>
 
   <div class="meta">
-    <span><span class="zh">版本 1.2.0</span><span class="en">Version 1.2.0</span></span>
+    <span><span class="zh">当前生效版本 1.1.0（已发布）</span><span class="en">Current version 1.1.0 (released)</span></span>
+    <span><span class="zh">下一版本 1.2.0（未发布，见下方预告）</span><span class="en">Next version 1.2.0 (unreleased, see notice below)</span></span>
+    <span><span class="zh">生效日期：2026 年 11 月 30 日</span><span class="en">Effective: November 30, 2026</span></span>
     <span><span class="zh">更新日期：2026 年 12 月 17 日</span><span class="en">Updated: December 17, 2026</span></span>
-    <span><span class="zh">生效日期：2026 年 12 月 17 日</span><span class="en">Effective: December 17, 2026</span></span>
+  </div>
+
+  <!-- ===== 下一版本预告（两个视图共用） ===== -->
+  <div class="notice">
+    <h3><span class="zh">下一版本（1.2.0）预告</span><span class="en">Coming in 1.2.0</span></h3>
+    <p><span class="zh"><b>当前在应用市场提供的是 1.1.0，免费下载。</b>下一版本 1.2.0 计划改为<b>付费下载（一次性购买，购买后可长期使用），不设内购</b>。下方正文所述为 1.1.0 的实际情况，本节不改变正文任何条款；最终价格、支付与退款以应用市场商品页及平台规则为准。</span><span class="en"><b>The version currently on AppGallery is 1.1.0 and free to download.</b> The next version, 1.2.0, is planned to move to a <b>paid download (one-time purchase, no in-app purchases)</b>. The clauses below describe 1.1.0 as it ships today; this notice does not alter any of them. Final price, payment and refunds follow the AppGallery product page and platform rules.</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th><span class="zh">项目</span><span class="en">Item</span></th>
+          <th><span class="zh">1.1.0（当前）</span><span class="en">1.1.0 (current)</span></th>
+          <th><span class="zh">1.2.0（下一版本）</span><span class="en">1.2.0 (next)</span></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><span class="zh">获取方式</span><span class="en">Getting it</span></td>
+          <td><span class="zh">免费下载</span><span class="en">Free download</span></td>
+          <td><span class="zh">付费下载，一次性购买，无内购</span><span class="en">Paid download, one-time purchase, no IAP</span></td>
+        </tr>
+        <tr>
+          <td><span class="zh">题库主题</span><span class="en">Themes</span></td>
+          <td><span class="zh">14 个主题各免费 30 分钟，大杂烩不限时</span><span class="en">14 themes, 30 min each; Mixed unlimited</span></td>
+          <td><span class="zh">全部主题不设时长限制</span><span class="en">All themes with no time limit</span></td>
+        </tr>
+        <tr>
+          <td><span class="zh">界面</span><span class="en">Look</span></td>
+          <td><span class="zh">现有样式</span><span class="en">Current style</span></td>
+          <td><span class="zh">印刷拼贴硬边风格 + 页面切换与按键动效</span><span class="en">Print-collage hard-edge style with new transitions</span></td>
+        </tr>
+        <tr>
+          <td><span class="zh">折叠屏</span><span class="en">Foldables</span></td>
+          <td><span class="zh">常规适配</span><span class="en">Standard support</span></td>
+          <td><span class="zh">半折悬停只用朝上半屏，两面都能滑切题</span><span class="en">Half-fold uses the upper half only; swipe on either side</span></td>
+        </tr>
+        <tr>
+          <td><span class="zh">自定义题库</span><span class="en">Custom word packs</span></td>
+          <td><span class="zh">暂未开放</span><span class="en">Closed</span></td>
+          <td><span class="zh">仍暂未开放，功能保留</span><span class="en">Still closed; feature retained</span></td>
+        </tr>
+        <tr>
+          <td><span class="zh">权限与数据</span><span class="en">Permissions &amp; data</span></td>
+          <td><span class="zh">相机、麦克风、振动；完全离线</span><span class="en">Camera, mic, vibration; fully offline</span></td>
+          <td><span class="zh">与 1.1.0 完全一致，不新增权限</span><span class="en">Identical to 1.1.0, no new permissions</span></td>
+        </tr>
+      </tbody>
+    </table>
+    <p><span class="zh"><b>付费不改变任何数据承诺</b>：仍不联网、不上传、不收集个人信息，全部数据留在本机。1.2.0 正式发布时，本页将同步更新版本号与日期。</span><span class="en"><b>The purchase changes nothing about your data</b>: still fully offline, nothing uploaded, nothing collected, everything stays on your device. When 1.2.0 ships, this page will be updated with its version number and date.</span></p>
   </div>
 
   <!-- ===== 视图：隐私政策 ===== -->
@@ -153,7 +212,7 @@
       <h2><span class="num">02</span><span class="zh">相机权限与影像数据</span><span class="en">Camera permission and image data</span></h2>
       <p class="zh">相机权限仅在你进入比划对局、开启画面预览或开始录制视频时申请与使用。相机采集的画面在你的设备内存中实时渲染为预览画面，并在你开启录制时由相机录制能力写入本地视频文件。影像数据不会离开你的设备，我们无法查看、获取或备份你录制的任何画面。</p>
       <p class="zh">若你拒绝相机权限，对局仍可正常进行，画面区域将显示占位背景，但无法录制视频。</p>
-      <p class="en">Camera permission is requested and used only when you start a round, turn on the preview, or begin recording. The camera feed is rendered in device memory as a live preview, and when you start recording it is written to a local video file by the system screen-recording capability. Image data never leaves your device; we cannot view, obtain or back up any footage you record.</p>
+      <p class="en">Camera permission is requested and used only when you start a round, turn on the preview, or begin recording. The camera feed is rendered in device memory as a live preview, and when you start recording it is written to a local video file by the camera recording capability. Image data never leaves your device; we cannot view, obtain or back up any footage you record.</p>
       <p class="en">If you deny camera permission, you can still play — the camera area shows a placeholder background, but video recording is unavailable.</p>
     </div>
 
@@ -302,8 +361,8 @@
 </main>
 
 <footer>
-  <span class="zh">本页内容与应用内《用户协议》与《隐私政策》（协议版本 1.2.0）一致。应用内协议更新时，本页同步更新并提升版本号。</span>
-  <span class="en">This page mirrors the Terms of Service and Privacy Policy shown inside the app (agreement version 1.2.0). When the in-app agreement changes, this page is updated and the version number is raised.</span>
+  <span class="zh">本页内容与应用内《用户协议》与《隐私政策》一致，当前对应协议版本 1.1.0（应用市场在线版本）。1.2.0 发布时本页同步更新并提升版本号。</span>
+  <span class="en">This page mirrors the Terms of Service and Privacy Policy shown inside the app; it currently corresponds to agreement version 1.1.0, the version live on AppGallery. It will be updated, with a raised version number, when 1.2.0 ships.</span>
 </footer>
 
 <script>
