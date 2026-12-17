@@ -198,6 +198,44 @@
     <p><span class="zh"><b>付费不改变任何数据承诺</b>：仍不联网、不上传、不收集个人信息，全部数据留在本机。1.2.0 正式发布时，本页将同步更新版本号与日期。</span><span class="en"><b>The purchase changes nothing about your data</b>: still fully offline, nothing uploaded, nothing collected, everything stays on your device. When 1.2.0 ships, this page will be updated with its version number and date.</span></p>
   </div>
 
+  <!-- ===== 2.0.0 预告（开发中，未发布） ===== -->
+  <div class="notice">
+    <h3><span class="zh">再下一版本（2.0.0）开发中</span><span class="en">2.0.0 is in development</span></h3>
+    <p><span class="zh">2.0.0 <b>尚未发布</b>，以下为计划内容，最终以发布版本为准。</span><span class="en">2.0.0 <b>has not been released</b>. The following is planned and subject to change before release.</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th><span class="zh">项目</span><span class="en">Item</span></th>
+          <th><span class="zh">1.2.0（已定稿待发）</span><span class="en">1.2.0 (final, pending release)</span></th>
+          <th><span class="zh">2.0.0（开发中）</span><span class="en">2.0.0 (in development)</span></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><span class="zh">题量</span><span class="en">Questions</span></td>
+          <td><span class="zh">14 类主题，约 660 道</span><span class="en">14 categories, about 660 questions</span></td>
+          <td><span class="zh">600 余道，其中 160 余道为地区专属题，按设备地区自动启用</span><span class="en">600+ questions, 160+ of them regional, enabled according to the device region</span></td>
+        </tr>
+        <tr>
+          <td><span class="zh">地区判定</span><span class="en">Region detection</span></td>
+          <td><span class="zh">无</span><span class="en">None</span></td>
+          <td><span class="zh">读取系统语言、时区与地区，在本机判断；无需权限、不联网、不上传；可在设置里手动改</span><span class="en">Reads system language, time zone and region on the device; no permission, no network, no upload; can be changed manually in Settings</span></td>
+        </tr>
+        <tr>
+          <td><span class="zh">自定义题库</span><span class="en">Custom word packs</span></td>
+          <td><span class="zh">仍关闭</span><span class="en">Still closed</span></td>
+          <td><span class="zh">开放，最多 10 个，可重命名与删除</span><span class="en">Opens up: up to 10 packs, renameable and deletable</span></td>
+        </tr>
+        <tr>
+          <td><span class="zh">权限与数据</span><span class="en">Permissions &amp; data</span></td>
+          <td><span class="zh">相机、麦克风、振动；完全离线</span><span class="en">Camera, mic, vibration; fully offline</span></td>
+          <td><span class="zh">不新增任何权限，仍完全离线</span><span class="en">No new permissions; still fully offline</span></td>
+        </tr>
+      </tbody>
+    </table>
+    <p><span class="zh">因此 2.0.0 起，不同地区看到的题目总数可能不同，属正常设计；14 类通用主题在任何地区都可玩。这一点已写入下方隐私政策与用户协议。</span><span class="en">From 2.0.0 the question count can therefore differ by region by design; the 14 general categories are available everywhere. This is written into the privacy policy and terms below.</span></p>
+  </div>
+
   <!-- ===== 视图：隐私政策 ===== -->
   <article id="docPrivacy">
 
@@ -207,6 +245,10 @@
       <p class="zh">由于本应用未申请网络访问权限，它在技术上不具备向外发送数据的能力。</p>
       <p class="en">Funweid is a fully offline party word-guessing game for family gatherings and team-building warm-ups. It has no server and connects to no cloud service. We do not collect, store or upload any personal information. We do not access your contacts, SMS, call logs, location, clipboard, photo library or file list, and we do not collect device identifiers (such as IMEI, OAID or Android ID) or your list of installed apps.</p>
       <p class="en">Because the app does not request network access permission, it is technically incapable of sending data off your device.</p>
+      <p class="zh"><b>设备语言、时区与地区（2.0.0 起）。</b>为把题目匹配到你所在的地区，应用会读取设备的系统语言、系统时区与系统地区设置（例如 <code>zh-CN</code>、<code>Asia/Kuala_Lumpur</code>、<code>MY</code>）。这一读取<b>不需要任何权限授权，不会弹出授权窗口</b>，也不涉及定位、IP 地址或任何可识别你身份的信息。判定结果只在设备内存中用于筛选题目，不写入服务器、不写入日志、不参与任何统计。由于应用不具备联网能力，这些信息无法离开你的设备。若判定结果与你的实际所在地不符，可在「设置 → 题目地区」手动更正，手动选择同样只保存在本机。</p>
+      <p class="en"><b>Device language, time zone and region (from 2.0.0).</b> To match questions to where you are, the app reads your device's system language, system time zone and system region (for example <code>zh-CN</code>, <code>Asia/Kuala_Lumpur</code>, <code>MY</code>). This read <b>requires no permission grant and shows no authorization prompt</b>, and involves no location data, IP address or anything that could identify you. The result is used only in device memory to filter questions; it is never written to a server, never written to a log, and never used for analytics. Because the app has no network capability, this information cannot leave your device. If the result does not match where you actually are, you can change it under Settings → Question region; a manual choice is likewise stored only on this device.</p>
+      <p class="zh">由此带来的正常差异：不同地区看到的题目总数可能不同（地区专属题只在对应地区出现），通用题目在任何地区都可玩。对外标注的题量为「600 余道」的量级口径。</p>
+      <p class="en">One expected consequence: the number of questions can differ by region, because region-specific questions appear only in their own region, while general questions are available everywhere. The advertised figure of "600+ questions" is an order-of-magnitude statement.</p>
     </div>
 
     <div class="clause">
@@ -304,6 +346,8 @@
       <p class="zh">本应用不提供账号体系、云同步、在线对战、社交分享平台与广告服务；本应用通过华为应用市场以付费下载方式提供，购买与结算均由应用市场完成，不含应用内购买、订阅与充值。</p>
       <p class="en">The app provides the following on-device features: built-in multilingual word decks (19 languages, 14 categories), word-guessing rounds, live camera preview, recording of a round into a local video, result statistics and playback, history management, a recycle bin, local import of TXT word packs, and personal settings such as interface language, sound and vibration. All built-in categories are unlocked in this version; the previous per-category trial time limit has been removed.</p>
       <p class="en">The app provides no account system, cloud sync, online multiplayer, social platform or advertising. The app is distributed as a paid download through HUAWEI AppGallery, which handles the purchase and settlement; it contains no in-app purchases, subscriptions or top-ups.</p>
+      <p class="zh"><b>内容地区适配（2.0.0 起）。</b>部分题目具有地域性（东南亚、日本与韩国、拉丁美洲、印度洋与非洲、大洋洲、北美、欧洲的谐音与食物名称），只在该地区出现。为此应用会读取设备的系统语言、时区与地区设置，在本机判断你所在的地区，据此决定展示哪些题目。该读取无需权限、不联网、不上传；你可在「设置 → 题目地区」手动指定或恢复「自动」。因此<b>不同设备、不同地区看到的题目总数可能不同</b>，属正常设计，不构成功能缺失或虚假宣传；14 类通用主题在任何地区均可使用，对外题量为「600 余道」的量级口径。</p>
+      <p class="en"><b>Regional content (from 2.0.0).</b> Some questions are regional by nature (puns and food names from Southeast Asia, Japan and Korea, Latin America, the Indian Ocean and Africa, Oceania, North America and Europe) and appear only in their own region. To do this the app reads your device's system language, time zone and region, decides your region on the device, and shows the matching questions. The read needs no permission, uses no network and uploads nothing; you can set the region manually or return to Auto under Settings → Question region. As a result <b>the number of questions can differ between devices and regions</b>; this is by design and is neither a missing feature nor misleading advertising. The 14 general categories are available everywhere, and "600+ questions" is an order-of-magnitude figure.</p>
     </div>
 
     <div class="clause">
